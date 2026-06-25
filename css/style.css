@@ -1,0 +1,27 @@
+body {
+    background-color: #f8f9fa;
+}
+
+/* Pequeno espaçamento extra para os textos de explicação */
+.texto-escondido {
+    background-color: #e9ecef;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Classe que esconde textos de explicação */
+.escondido {
+    display: none;
+}
+
+/* Margem inferior simples */
+footer {
+    margin-top: 20px;
+}
+
+/* Padroniza o tamanho das logos */
+.logo-tecnologia {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
